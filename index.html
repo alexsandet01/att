@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empresa Technology</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topo">
+    <img src="./Logo/Logo.png" alt="Logo">
+    <h1>Empresa Technology</h1>
+</header>
+
+<main>
+
+<div class="frmEmpresaCSS">
+    <h2>Bem-vindo</h2>
+    <p>Explore nossos produtos de tecnologia de última geração. Selecione um produto para ver mais detalhes e imagens. Estamos aqui para oferecer a melhor experiência em tecnologia para você!</p>
+</div>
+
+<div class="frmEmpresaCSS">
+
+<form name="frmEmpresa">
+
+    <label for="produto">Escolha um produto:</label>
+    <select id="produto" name="produto">
+        <option value="">Selecione o produto</option>
+        <option value="Samsung Galaxy S24">Samsung Galaxy S24</option>
+        <option value="iPhone 15">iPhone 15</option>
+        <option value="PlayStation 5">PlayStation 5</option>
+        <option value="Xbox Series X">Xbox Series X</option>
+        <option value="MacBook Air M2">MacBook Air M2</option>
+        <option value="Dell XPS 13">Dell XPS 13</option>
+        <option value="Apple Watch Series 9">Apple Watch Series 9</option>
+        <option value="AirPods Pro 2">AirPods Pro 2</option>
+    </select>
+
+    <br><br>
+
+    <button type="button" onclick="mostrarProduto()">Mostrar Produto</button>
+    <button type="button" onclick="limparProduto()">Limpar</button>
+
+</form>
+
+<br>
+
+<img id="imagem" src="" alt="Sem imagem" width="250">
+
+<p id="nome"></p>
+<p id="descricao"></p>
+
+</div>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Empresa Technology. Todos os direitos reservados.</p>
+    <p>Desenvolvido por Alexsander</p>
+</footer>
+
+<script src="main.js"></script>
+
+</body>
+</html>

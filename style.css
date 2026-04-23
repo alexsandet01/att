@@ -1,0 +1,102 @@
+body{
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #0f0f1a, #1a0033, #000);
+    color: #eaeaea;
+}
+
+
+.topo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    background: linear-gradient(180deg, #6a00ff, #3b1ca8);
+    padding: 25px;
+    box-shadow: 0 0 20px rgba(138, 43, 226, 0.5);
+}
+
+.topo img{
+    width: 55px;
+}
+
+.topo h1{
+    margin: 0;
+    font-size: 38px;
+    letter-spacing: 1px;
+}
+
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.frmEmpresaCSS{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 30px;
+    background: linear-gradient(145deg, #6a00ff, #4b0082);
+    padding: 25px;
+    border-radius: 15px;
+    width: 320px;
+    box-shadow: 0 0 25px rgba(128, 0, 255, 0.4);
+    transition: 0.3s;
+}
+
+.frmEmpresaCSS:hover{
+    transform: scale(1.03);
+    box-shadow: 0 0 35px rgba(200, 0, 255, 0.7);
+}
+
+
+h2{
+    font-size: 36px;
+    margin-bottom: 15px;
+    color: #ff00ff;
+}
+
+
+p{
+    text-align: center;
+    font-size: 14px;
+}
+
+
+select, button{
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    margin: 5px;
+}
+
+button{
+    background: #d400ff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background: #ff00ff;
+    transform: scale(1.05);
+}
+
+
+#imagem{
+    margin-top: 15px;
+    border-radius: 10px;
+    background: white;
+    padding: 10px;
+}
+
+footer{
+    margin-top: auto;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    opacity: 0.7;
+}
